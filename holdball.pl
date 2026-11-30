@@ -3,6 +3,8 @@
 # this program uses libsdl-perl (SDL 1.2)
 # using apt to install: sudo apt install -y libsdl-perl
 
+# this is like a ping pong game, but... well, just a fun little script to test this SDL :)
+
 use strict;
 use warnings;
 use SDL;
