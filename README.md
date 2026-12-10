@@ -1,2 +1,8 @@
-SDL 1.2: sudo apt install libsdl-perl (Debian/Ubuntu)
-Tk: sudo xbps-install -S perl-Tk (Void)
+SDL 1.2 (Debian/Ubuntu): <br>
+```
+sudo apt install libsdl-perl
+```
+Tk (Void Linux): <br>
+```
+sudo xbps-install -S perl-Tk
+```
