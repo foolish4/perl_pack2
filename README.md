@@ -6,7 +6,7 @@ Tk (Void Linux): <br>
 ```
 $ sudo xbps-install -S perl-Tk
 ```
-Term::ReadKey: <br>
+Term::ReadKey (Void Linux): <br>
 ```
 $ sudo xbps-install -S perl-Term-ReadKey
 ```
