@@ -1,5 +1,7 @@
 #!/usr/bin/env perl
 
+# the 'S' character is moving!
+
 use strict;
 use warnings;
 use Term::ReadKey;
