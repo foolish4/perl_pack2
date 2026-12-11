@@ -1,8 +1,12 @@
 SDL 1.2 (Debian/Ubuntu): <br>
 ```
-sudo apt install libsdl-perl
+$ sudo apt install libsdl-perl
 ```
 Tk (Void Linux): <br>
 ```
-sudo xbps-install -S perl-Tk
+$ sudo xbps-install -S perl-Tk
+```
+Term::ReadKey: <br>
+```
+$ sudo xbps-install -S perl-Term-ReadKey
 ```
