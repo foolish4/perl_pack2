@@ -10,3 +10,4 @@ Term::ReadKey (Void Linux): <br>
 ```
 $ sudo xbps-install -S perl-Term-ReadKey
 ```
+Recommend this font: *monosquare_extended.ttf* <br>
