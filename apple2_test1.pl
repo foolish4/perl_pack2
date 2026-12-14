@@ -2,8 +2,8 @@ use strict;
 use warnings;
 use Time::HiRes qw(sleep);
 
-# okay i ran out of name
-# try to run it! ;D
+#okay i ran out of name
+#try to run it! ;D
 
 $| = 1;
 
