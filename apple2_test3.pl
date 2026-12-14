@@ -2,7 +2,7 @@ use strict;
 use warnings;
 use Time::HiRes qw( sleep );
 
-# awesome line animation!
+#awesome line animation!
 
 $| = 1;
 
