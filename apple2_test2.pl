@@ -2,8 +2,8 @@ use strict;
 use warnings;
 use Time::HiRes qw(sleep);
 
-# high resolution graphics haha!
-# so, newer approach to draw_screen
+#high resolution graphics haha!
+#so, newer approach to draw_screen
 
 $| = 1;
 
