@@ -3,7 +3,7 @@ use warnings;
 use Time::HiRes qw(sleep);
 use Term::ReadKey;
 
-# still playable ;)
+#still playable ;)
 
 $|=1;
 
