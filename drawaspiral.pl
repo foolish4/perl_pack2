@@ -3,9 +3,9 @@ use warnings;
 use Time::HiRes qw(sleep);
 use Term::ReadKey;
 
-# i don't understand why the code looks so weird, i code in vanilla emacs
-# anyways, HUGE HAPPINESS RIGHT NOW!
-# we can draw a spiral!!
+#i don't understand why the code looks so weird, i code in vanilla emacs
+#anyways, HUGE HAPPINESS RIGHT NOW!
+#we can draw a spiral!!
 
 $|=1;
 
