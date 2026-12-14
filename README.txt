@@ -1,3 +1,7 @@
-I recommend this font: *monosquare_extended.ttf*!!
+	I use this font: monosquare_extended.ttf.
+	It seems very suitable!
 
-Term::ReadKey (Void Linux): sudo xbps-install -S perl-Term-ReadKey
+	Term::ReadKey (Void Linux):
+		      +----------------------------------------+
+		      | sudo xbps-install -S perl-Term-ReadKey |
+		      +----------------------------------------+
